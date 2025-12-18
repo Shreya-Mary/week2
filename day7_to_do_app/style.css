@@ -1,0 +1,21 @@
+/* Completed task style */
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Light Theme */
+.light {
+    background-color: #f8f9fa;
+}
+
+/* Dark Theme */
+.dark {
+    background-color: #121212;
+    color: white;
+}
+
+.dark .card {
+    background-color: #1e1e1e;
+    color: white;
+}
